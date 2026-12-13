@@ -1,19 +1,23 @@
-# Proyecto de Evaluación GitHub y Markdown
+# Proyecto de evaluación GitHub y MarkDown
 ## Descripción
 Este repositorio forma parte de una **actividad de evaluación** cuyo objetivo es comprobar el uso correcto de:
+
 - Git y Github
 - Markdown
-- Buenas prácticas de documentaciíon técnica
+- Buenas prácticas de documentación
+
 El documento sirve como ejemplo de un `README.md` **bien estructurado**, claro y profesional.
 > Este proyecto no tiene funcionalidad real. Su finalidad es **didáctica.**
 ---
-##Estructura del repositorio
+## Estructura del repositorio
+
 |Ruta|Descripción|
-|----------|----------|
+|-----------|-----------|
 |`/src`|Código fuente del proyecto|
 |`/docs`|Documentación adicional|
 |`/assets`|Imágenes y recursos|
-|`README.md`|Documento principal|
+|`/README.md`|Documento principal|ç
+
 ---
 ## Instalación
 1. Clona el repositorio:
@@ -28,24 +32,21 @@ Lista de pasos para seguir en un proyecto [^1]
 Otra lista no numerica:
 - Aprobar
 - Si o si
+Enlace a la web de mi instituto: [GF](https://www.gregoriofer.com)
 
-Enlace a la web de mi instituto: [GF](https://gregoriofer.com)
+Imagen de mi instituto: ![LOGO](https://www.gregoriofer.com/logo.jpg)
 
-Imagen de mi instituto: ![LOGO](https://gregoriofer.com/logo.jpg)
-
-Checkbox:
+Chekbox:
 - [ ] Futbol
 - [ ] Baloncesto
 - [ ] Pimpon
+Esto sirve para marcar cosas <mark>Esto esta marcado </mark>
 
-Esto sirve para marcar cosas <mark>Esto esta marcado</mark>
-<dt>
-  <dl><mark>Titulo marcado</mark></dl>
+<dl>
+  <dt><mark>Titulo marcado</mark></dt>
   <dd>Descripcion del titulo</dd>
-</dt>
----
+</dl>
 
-[^1]: Pie de página
-
+[^1]:Este es el pie de página
 
 
